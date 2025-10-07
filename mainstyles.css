@@ -1,0 +1,18 @@
+body{
+  background-color: rgb(248, 158, 245);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin: 10%;
+}
+.sectionstyle{
+float: right;
+margin-left: 2px;
+}
+.img{
+  float: left;
+  width: 35%;
+  height: 40%;
+  margin-right: 4px;
+}
+.foot{
+  float: inline-end;
+}
